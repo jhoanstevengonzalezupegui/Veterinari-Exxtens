@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="co.edu.uniquindio.poo.veterinariajfx.controller.PrimaryController"
+            prefWidth="600" prefHeight="400">
+
+    <top>
+        <VBox alignment="CENTER" spacing="10" padding="20">
+            <Label text="Clínica Veterinaria Vida Animal"
+                   style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+            <Label text="Menú Principal"
+                   style="-fx-font-size: 16px;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacin
